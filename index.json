@@ -1,0 +1,120 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "SI",
+  "name": "Slovenia"
+ },
+ "at": "2026-12-09T14:00:03Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 144130,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12999,
+   "bytes": 899738,
+   "south": 41.3146,
+   "north": 45.6679
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 12987,
+   "bytes": 899761,
+   "south": 45.6678,
+   "north": 45.8528
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 12924,
+   "bytes": 899755,
+   "south": 45.8527,
+   "north": 45.9577
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 13073,
+   "bytes": 899773,
+   "south": 45.9576,
+   "north": 46.0466
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 13235,
+   "bytes": 899805,
+   "south": 46.0465,
+   "north": 46.0837
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 13050,
+   "bytes": 899778,
+   "south": 46.0836,
+   "north": 46.1832
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 13046,
+   "bytes": 899729,
+   "south": 46.1832,
+   "north": 46.2722
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 13034,
+   "bytes": 899737,
+   "south": 46.2721,
+   "north": 46.3725
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 12887,
+   "bytes": 899727,
+   "south": 46.3724,
+   "north": 46.4688
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 12898,
+   "bytes": 899768,
+   "south": 46.4687,
+   "north": 46.5599
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 12944,
+   "bytes": 899767,
+   "south": 46.5598,
+   "north": 46.7638
+  },
+  {
+   "file": "places/part-0012.json",
+   "count": 1053,
+   "bytes": 73893,
+   "south": 46.7638,
+   "north": 46.9366
+  }
+ ],
+ "bytes": 9971231,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 11071,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 11071,
+    "bytes": 770755,
+    "south": 45.4225,
+    "north": 46.8775
+   }
+  ],
+  "bytes": 770755
+ },
+ "repository": "civic-perks-osm-si",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
