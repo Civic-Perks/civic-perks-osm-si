@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.91,"west":15.37,"north":45.92,"east":15.38},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12194050929",45.91019,15.37528,"","emergency/defibrillator"],["node/12194091018",45.91023,15.37518,"","amenity/fire_station"]]}

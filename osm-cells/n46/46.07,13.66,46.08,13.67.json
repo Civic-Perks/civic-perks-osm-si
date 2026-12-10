@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.07,"west":13.66,"north":46.08,"east":13.67},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1277910243",46.07699,13.6653,"Sv. Anton","amenity/place_of_worship"],["node/13640707401",46.07735,13.66281,"","emergency/defibrillator"]]}

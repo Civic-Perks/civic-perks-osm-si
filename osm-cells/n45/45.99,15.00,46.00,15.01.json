@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.99,"west":15,"north":46,"east":15.01},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/425806441",45.99159,15.00918,"Sveti Marko","amenity/place_of_worship"],["node/11730668285",45.99377,15.00688,"","historic/wayside_shrine"]]}

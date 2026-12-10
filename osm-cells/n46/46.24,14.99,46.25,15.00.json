@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":46.24,"west":14.99,"north":46.25,"east":15},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/291208693",46.24877,14.99032,"","amenity/parking"],["node/2218522922",46.24885,14.99009,"Prekopa","highway/bus_stop"]]}

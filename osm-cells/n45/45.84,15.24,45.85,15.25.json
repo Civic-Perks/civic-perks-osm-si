@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":45.84,"west":15.24,"north":45.85,"east":15.25},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/848205180",45.84169,15.24693,"","amenity/parking"],["node/1789171583",45.84796,15.24936,"Kronovo","highway/bus_stop"]]}
