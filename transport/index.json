@@ -1,0 +1,43 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "SI",
+  "name": "Slovenia"
+ },
+ "at": "2026-12-23T13:58:22Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 10059,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 8617,
+   "bytes": 899772,
+   "south": 41.3146,
+   "north": 46.5457
+  },
+  {
+   "file": "transport/stops/part-0002.json",
+   "count": 1442,
+   "bytes": 139882,
+   "south": 46.5456,
+   "north": 46.8601
+  }
+ ],
+ "bytes": 1039654,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 676,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 676,
+    "bytes": 314479
+   }
+  ],
+  "bytes": 314479,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}

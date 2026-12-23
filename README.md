@@ -4,8 +4,9 @@ The named places and the cities of **Slovenia** (SI), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 144,130 places in 12 part(s) of this repository
-- 11,071 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 144,800 places in 12 part(s) of this repository
+- 11,075 cities, towns, villages and hamlets in 1 file(s) under `cities/`
+- 10,059 transport stops and 676 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **4 cities**, **69 towns** and 10,998 smaller settlements, 11,071 rows in all:
+The cities and towns this repository names — **4 cities**, **69 towns** and 11,002 smaller settlements, 11,075 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
